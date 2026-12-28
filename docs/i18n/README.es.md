@@ -4,12 +4,12 @@
 
 *Esta traducción se hizo con IA a partir de la [versión en inglés](../../README.md) y todavía no la ha revisado un hablante nativo. [Las correcciones son bienvenidas](../../CONTRIBUTING.md).*
 
-**Tu cuerpo. Tus datos. En un solo lugar.**
+**Tu cuerpo. Tus datos. En un solo lugar. La privacidad, primero.**
 
-Un panel de salud de código abierto que es tuyo y funciona donde tú decidas.
+Una plataforma de código abierto para el seguimiento de tu salud, que es tuya y funciona donde tú decidas.
 
 > [!NOTE]
-> El proyecto está en una fase muy temprana. Esta página describe la idea y la dirección. Todavía no hay ninguna versión para instalar.
+> El proyecto está en una fase temprana. Esta página describe la idea y la dirección. Todavía no hay ninguna versión para instalar.
 
 ## Por qué estoy creando esto
 
@@ -17,11 +17,11 @@ La vida de hoy es rápida y exigente, y millones de personas descuidan su salud 
 
 El marketing de salud y bienestar hace que todo parezca fácil, y nos lo creemos. La verdad es que, con unos pocos cambios pequeños en nuestros hábitos y la herramienta adecuada, podemos estar muchas veces más sanos sin pagar otra «suscripción» más.
 
-En 2027, con el avance de los modelos de IA, que cada persona tenga su propio entrenador, nutricionista y asesor personalizado se está volviendo casi un juego de niños.
+En 2027, con el avance de los modelos de IA, que cada persona tenga su propio entrenador, nutricionista y asesor personalizados se está volviendo casi un juego de niños.
 
 El problema que veo es que en realidad no eres dueño de tus datos de salud. Se quedan en los wearables y dispositivos inteligentes que los registran. Hay cientos de aplicaciones de peso, ayuno, comida y entrenamiento, todo está por todas partes y ahora mismo es difícil reunirlo en 1 solo lugar.
 
-Esa es mi motivación para empezar este proyecto, y para hacerlo de código abierto. Intentaré crear algo útil que ayude al menos a 1 persona (a mí). Si alguien más se ve reflejado y le da una oportunidad, me alegraré. En cualquier caso, pondré mucho esfuerzo en diseñar, desarrollar y probar bien Body Assistant.
+Esa es mi motivación para empezar este proyecto, y para hacerlo de código abierto. Intentaré crear algo útil que ayude al menos a 1 persona (a mí). Si alguien más se ve reflejado y le da una oportunidad, me alegraré. En cualquier caso, pondré mucho esfuerzo en planificar, diseñar y probar bien Body Assistant.
 
 \- Angel
 
@@ -40,10 +40,49 @@ Body Assistant no reemplazará a tu médico. El objetivo es que llegues con todo
 - **Paneles:** estadísticas como las de las aplicaciones de salud que ya conoces, que te muestran cómo está tu cuerpo, pero organizadas como tú quieras.
 - **Sincronización automática:** adaptadores que extraen tus datos de distintos sistemas y los guardan localmente, contigo. A partir de ahí, haces con ellos lo que quieras.
 - **AI Health Skills:** tú eliges qué parte de tus datos se analiza, con qué modelo y con qué objetivo. Definiremos las skills junto con la comunidad.
-- **En cualquier dispositivo:** diseño adaptable y PWA, y más adelante aplicaciones móviles.
-- **Plugins y temas:** para que funcione y se vea como tú quieras.
+- **En cualquier dispositivo:** diseño adaptable y PWA en el navegador, y más adelante aplicaciones móviles nativas.
+- **Addons y temas:** para que funcione y se vea como tú quieras.
 
 Empiezo por el registro manual y los paneles, porque sin una buena base lo demás no tiene sentido. Después vendrán la sincronización automática y la IA.
+
+### Adaptadores y Addons
+
+Habrá 2 formas de ampliar la plataforma: los Ingest Adapters traen tus datos y los Addons añaden funciones extra.
+
+#### Ingest Adapters
+
+Este tipo de adaptador nos permitirá aprovechar proyectos OSS que ya existen. Alrededor de cada uno construimos un módulo autónomo y fácil de desplegar que se comunica con CORE, para que no tengas que mantener esa integración por tu cuenta. Mi objetivo es que mantengamos adaptadores oficiales para proyectos OSS populares que se desarrollen activamente y se puedan «empaquetar», de modo que los datos y el flujo de ingesta se ajusten a las necesidades que define el sistema.
+
+Aquí también, el objetivo es que todo sea AI Config First y que los adaptadores se puedan añadir fácilmente al despliegue principal.
+
+Cada uno de los proyectos de ejemplo de abajo tiene sus propios requisitos y particularidades. Creo que podemos unificarlos y empaquetarlos para que estén disponibles como módulos fáciles de configurar.
+
+Ejemplos de proyectos para integrar:
+
+- [Open Health Sync](https://github.com/soma-intelligence/open-health-sync)
+- [Nightscout](https://github.com/nightscout/cgm-remote-monitor)
+- [Open Wearables](https://github.com/the-momentum/open-wearables)
+- [python-garminconnect](https://github.com/cyberjunky/python-garminconnect)
+
+Estos proyectos son independientes y no están afiliados a Body Assistant.
+
+#### Addons
+
+El proyecto tendrá una API documentada que seguirá SemVer y todas las prácticas modernas de acceso a una API. Aun así, no intentaré meterlo todo en CORE. Algunas de las funciones que no son críticas para que CORE sirva a las personas y les dé todo lo que necesitan para su salud y su cuerpo quizá se construyan como módulos externos.
+
+De nuevo con la idea de AI First config & deploy, y con runbooks y manuales si quieres hacerlo a mano. Todavía tenemos que trazar los límites de los distintos módulos.
+
+### Aplicaciones
+
+Las aplicaciones y la integración con wearables también son un objetivo principal del proyecto. Todos los datos recogidos de muchas plataformas deberían volver a estar a tu alcance, en el formato más cómodo y en cualquier dispositivo.
+
+Las aplicaciones deberían facilitarte el registro manual con pantallas fáciles de usar y recordatorios. También deberían mostrar toda la información disponible de forma visual y accesible.
+
+Aquí también habrá un alto nivel de personalización. Pero lo más probable es que las aplicaciones móviles tengan que ser nativas en lugar de basarse en PWA, para poder usar todas las funciones de cada sistema.
+
+Las aplicaciones y el acceso a tu información contarán con el soporte oficial del proyecto. Eso no impide que cualquiera cree y ofrezca su propia versión que funcione con la API y sus protecciones. Así siempre habrá sitio para una aplicación mejor.
+
+En las primeras versiones, el objetivo de las aplicaciones será ofrecerte una interfaz cómoda para introducir a mano lo que te importe en ese momento. Cuando tengamos una base y una arquitectura estables, pasaré a trabajar en la visualización de los datos y a pulir las propias aplicaciones.
 
 ### La plataforma es tuya
 
@@ -53,17 +92,17 @@ Si te interesa la automatización IoT, probablemente conozcas Home Assistant. Gr
 
 Tus datos se quedan contigo. Si eliges un modelo de IA en la nube, recibirá solo lo que tú decidas enviar, y es posible que su proveedor te cobre aparte. Si no quieres que nada salga de tu equipo, el objetivo es que también puedas usar un modelo local.
 
-## AI First
-
-Usaré IA y un enfoque SDD (Spec-Driven Development) para construir la plataforma. Todo lo que hagamos en ella quedará descrito en archivos de contexto. Así, en cualquier momento, cualquier agente de IA sabrá qué está pasando, cuáles son los objetivos y las reglas, y qué herramientas y arquitectura están aprobadas.
-
-La idea se me ocurrió ya en mayo de 2026, pero 2027 parece el año adecuado para un proyecto así.
-
 ## Comunidad
 
 Si te gusta esta visión, me encantaría que se formara de manera natural una comunidad a su alrededor, con gente que ayude de todas las formas posibles: desde programación y diseño hasta médicos que quieran preparar AI Skills en su especialidad.
 
 Si te interesa, escríbeme como te resulte más cómodo. ¡Hablemos!
+
+## AI First
+
+Usaré IA y un enfoque SDD (Spec-Driven Development) para construir la plataforma. Todo lo que hagamos en ella quedará descrito en archivos de contexto. Así, en cualquier momento, cualquier agente de IA sabrá qué está pasando, cuáles son los objetivos y las reglas, y qué herramientas y arquitectura están aprobadas.
+
+La idea se me ocurrió ya en mayo de 2026, pero 2027 parece el año adecuado para un proyecto así.
 
 ## Cómo se sostendrá el proyecto
 

@@ -4,12 +4,12 @@
 
 *Diese Übersetzung wurde mit KI aus der [englischen Version](../../README.md) erstellt und noch nicht von Muttersprachlern geprüft. [Korrekturen sind willkommen](../../CONTRIBUTING.md).*
 
-**Dein Körper. Deine Daten. Alles an einem Ort.**
+**Dein Körper. Deine Daten. Alles an einem Ort. Privatsphäre zuerst.**
 
-Ein Open-Source-Gesundheits-Dashboard, das dir gehört und dort läuft, wo du es willst.
+Eine Open-Source-Plattform zum Tracken deiner Gesundheit, die dir gehört und dort läuft, wo du es willst.
 
 > [!NOTE]
-> Das Projekt steht noch ganz am Anfang. Diese Seite beschreibt die Idee und die Richtung. Es gibt noch keine Version zum Installieren.
+> Das Projekt steht noch am Anfang. Diese Seite beschreibt die Idee und die Richtung. Es gibt noch keine Version zum Installieren.
 
 ## Warum ich das baue
 
@@ -21,13 +21,13 @@ Das Marketing rund um Gesundheit und Wellness lässt alles einfach aussehen, und
 
 Das Problem, das ich sehe: Deine Gesundheitsdaten gehören dir nicht wirklich. Sie liegen bei den Wearables und smarten Geräten, die sie erfassen. Es gibt Hunderte Apps für Gewicht, Fasten, Ernährung und Training, alles ist überall verstreut, und im Moment ist es schwer, das alles an 1 Ort zusammenzubringen.
 
-Das ist meine Motivation, dieses Projekt zu starten, und zwar als Open Source. Ich werde versuchen, etwas Nützliches zu bauen, das mindestens 1 Person hilft (mir). Wenn sich noch jemand darin wiederfindet und dem Ganzen eine Chance gibt, freue ich mich. So oder so werde ich viel Arbeit hineinstecken, Body Assistant ordentlich zu entwerfen, zu bauen und zu testen.
+Das ist meine Motivation, dieses Projekt zu starten, und zwar als Open Source. Ich werde versuchen, etwas Nützliches zu bauen, das mindestens 1 Person hilft (mir). Wenn sich noch jemand darin wiederfindet und dem Ganzen eine Chance gibt, freue ich mich. So oder so werde ich viel Arbeit hineinstecken, Body Assistant ordentlich zu planen, zu entwerfen und zu testen.
 
 \- Angel
 
 ## Die Vision
 
-Ich möchte, dass sich Body Assistant auf jedem Computer oder Hosting leicht installieren lässt und der Einstieg supereinfach ist. Außerdem möchte ich Adapter für möglichst viele Wearables und smarte Gesundheitstracker, die deine Daten automatisch synchronisieren. Wir fangen mit ein paar an und fügen mit Hilfe der Community weitere hinzu.
+Ich möchte, dass sich Body Assistant auf jedem Computer oder bei jedem Hosting-Anbieter leicht installieren lässt und der Einstieg supereinfach ist. Außerdem möchte ich Adapter für möglichst viele Wearables und smarte Gesundheitstracker, die deine Daten automatisch synchronisieren. Wir fangen mit ein paar an und fügen mit Hilfe der Community weitere hinzu.
 
 Sobald die Daten strukturiert an einem Ort liegen, eröffnet das eine großartige Chance für personalisierte Dashboards und AI Insights. Sie könnten dir helfen, dich auf das Gespräch mit deinem Arzt vorzubereiten: was du fragen solltest, welche Untersuchungen ihr besprechen könntet, und ein Dokument mit allem, was er aus deinen Gesundheitsdaten braucht.
 
@@ -40,10 +40,49 @@ Body Assistant wird deinen Arzt nicht ersetzen. Das Ziel ist, dass du vorbereite
 - **Dashboards:** Statistiken wie in den Gesundheits-Apps, die du kennst, die dir zeigen, wie es deinem Körper geht, aber so angeordnet, wie du es willst.
 - **Automatische Synchronisierung:** Adapter, die deine Daten aus verschiedenen Systemen holen und lokal bei dir speichern. Ab da machst du damit, was du willst.
 - **AI Health Skills:** Du entscheidest, welcher Teil deiner Daten analysiert wird, von welchem Modell und mit welchem Ziel. Die Skills definieren wir gemeinsam mit der Community.
-- **Auf jedem Gerät:** responsives Design und PWA, später auch mobile Apps.
-- **Plugins und Themes:** damit es so funktioniert und aussieht, wie du es willst.
+- **Auf jedem Gerät:** responsives Design und PWA im Browser, später auch native mobile Apps.
+- **Addons und Themes:** damit es so funktioniert und aussieht, wie du es willst.
 
 Ich fange mit manuellem Tracking und Dashboards an, denn ohne ein gutes Fundament ergibt der Rest keinen Sinn. Danach kommen die automatische Synchronisierung und KI.
+
+### Adapter und Addons
+
+Es wird 2 Möglichkeiten geben, die Plattform zu erweitern: Ingest Adapters holen deine Daten rein, Addons bringen zusätzliche Funktionen mit.
+
+#### Ingest Adapters
+
+Mit dieser Art von Adaptern können wir bestehende OSS-Projekte nutzen. Um jedes davon bauen wir ein eigenständiges Modul, das sich leicht deployen lässt und mit CORE kommuniziert, damit du diese Integration nicht selbst pflegen musst. Mein Ziel ist, dass wir offizielle Adapter für beliebte OSS-Projekte pflegen, die aktiv entwickelt werden und sich „verpacken“ lassen, sodass die Daten und der Ingestion-Flow zu den Anforderungen passen, die das System vorgibt.
+
+Auch hier ist das Ziel, dass alles AI Config First ist und sich die Adapter leicht zum Haupt-Deployment hinzufügen lassen.
+
+Jedes der Beispielprojekte unten hat seine eigenen Anforderungen und Besonderheiten. Ich denke, wir können sie vereinheitlichen und verpacken, sodass sie als Module mit einfacher Konfiguration verfügbar sind.
+
+Beispielprojekte für die Integration:
+
+- [Open Health Sync](https://github.com/soma-intelligence/open-health-sync)
+- [Nightscout](https://github.com/nightscout/cgm-remote-monitor)
+- [Open Wearables](https://github.com/the-momentum/open-wearables)
+- [python-garminconnect](https://github.com/cyberjunky/python-garminconnect)
+
+Diese Projekte sind unabhängig und stehen in keiner Verbindung zu Body Assistant.
+
+#### Addons
+
+Das Projekt bekommt eine dokumentierte API, die SemVer und allen modernen Praktiken für den API-Zugriff folgt. Trotzdem werde ich nicht versuchen, alles in CORE unterzubringen. Manche Funktionen, die nicht entscheidend dafür sind, dass CORE den Menschen dient und ihnen alles gibt, was sie für ihre Gesundheit und ihren Körper brauchen, werden vielleicht als externe Module gebaut.
+
+Auch das wieder mit der Idee von AI First config & deploy, und mit Runbooks und Anleitungen, falls du es von Hand machen willst. Die Grenzen zwischen den einzelnen Modulen müssen wir erst noch ziehen.
+
+### Apps
+
+Apps und die Integration mit Wearables sind ebenfalls ein Hauptziel des Projekts. Alle Daten, die auf vielen Plattformen gesammelt wurden, sollen dir wieder zur Verfügung stehen, im praktischsten Format und auf jedem Gerät.
+
+Die Apps sollen dir mit übersichtlichen Eingabemasken und Erinnerungen das manuelle Tracking erleichtern. Außerdem sollen sie alle verfügbaren Informationen anschaulich und leicht verständlich darstellen.
+
+Auch hier wird es ein hohes Maß an Personalisierung geben. Die mobilen Apps werden aber höchstwahrscheinlich nativ sein müssen statt PWA-basiert, damit sie alle Funktionen des jeweiligen Systems nutzen können.
+
+Die Apps und der Zugriff auf deine Informationen werden vom Projekt offiziell unterstützt. Das hindert niemanden daran, eine eigene Version zu bauen und anzubieten, die mit der API und ihren Schutzmechanismen arbeitet. So bleibt immer Platz für eine bessere App.
+
+In den ersten Versionen sollen die Apps dir eine Oberfläche bieten, über die du bequem von Hand eintragen kannst, was dir gerade wichtig ist. Sobald das Fundament und die Architektur stabil sind, kümmere ich mich um die Visualisierung der Daten und den Feinschliff an den Apps selbst.
 
 ### Die Plattform gehört dir
 
@@ -53,17 +92,17 @@ Wenn du dich für IoT-Automatisierung interessierst, kennst du wahrscheinlich Ho
 
 Deine Daten bleiben bei dir. Wenn du dich für ein KI-Modell in der Cloud entscheidest, bekommt es nur das, was du ihm schicken willst, und der Anbieter stellt dir dafür möglicherweise separat Kosten in Rechnung. Wenn nichts deinen Rechner verlassen soll, ist das Ziel, dass du auch ein lokales Modell nutzen kannst.
 
-## AI First
-
-Ich werde KI und einen SDD-Ansatz (Spec-Driven Development) nutzen, um die Plattform zu bauen. Alles, was wir daran machen, wird in Kontextdateien beschrieben. So weiß jeder KI-Agent jederzeit, was gerade passiert, welche Ziele und Regeln gelten und welche Werkzeuge und welche Architektur freigegeben sind.
-
-Die Idee kam mir schon im Mai 2026, aber 2027 fühlt sich wie das richtige Jahr für so ein Projekt an.
-
 ## Community
 
 Wenn dir diese Vision gefällt, würde ich mich freuen, wenn darum herum ganz natürlich eine Community entsteht, mit Menschen, die auf alle möglichen Arten helfen: von Programmierung und Design bis hin zu Ärzten, die AI Skills in ihrem Fachgebiet vorbereiten würden.
 
 Wenn du Interesse hast, schreib mir, wie es dir am besten passt. Lass uns reden!
+
+## AI First
+
+Ich werde KI und einen SDD-Ansatz (Spec-Driven Development) nutzen, um die Plattform zu bauen. Alles, was wir daran machen, wird in Kontextdateien beschrieben. So weiß jeder KI-Agent jederzeit, was gerade passiert, welche Ziele und Regeln gelten und welche Werkzeuge und welche Architektur freigegeben sind.
+
+Die Idee kam mir schon im Mai 2026, aber 2027 fühlt sich wie das richtige Jahr für so ein Projekt an.
 
 ## Wie sich das Projekt tragen wird
 

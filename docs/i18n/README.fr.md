@@ -13,13 +13,13 @@ Une plateforme open source de suivi de votre santé, qui vous appartient et qui 
 
 ## Pourquoi je crée ce projet
 
-La vie d'aujourd'hui est rapide et exigeante, et des millions de gens négligent leur santé et ne prennent pas soin de leur corps ni de leur esprit. Bien souvent, c'est parce qu'en prendre soin demande encore plus d'efforts (du moins dans notre tête), et pas seulement physiques, mais aussi mentaux.
+La vie d'aujourd'hui est rapide et exigeante, dans un monde envahi par le marketing, et des millions de gens négligent leur santé et ne prennent pas soin de leur corps ni de leur esprit. Bien souvent, c'est parce qu'en prendre soin demande encore plus d'efforts (du moins dans notre tête), et pas seulement physiques, mais aussi mentaux.
 
-Le marketing de la santé et du bien-être donne l'impression que tout est facile, et nous lui faisons confiance. La vérité, c'est qu'avec quelques petits changements dans nos habitudes et le bon outil, notre santé peut être plusieurs fois meilleure, sans prendre un énième « abonnement ».
+Le marketing de la santé et du bien-être donne l'impression que tout est facile avec ses produits et difficile sans eux, et nous lui faisons confiance. La vérité, c'est qu'avec quelques petits changements dans nos habitudes et le bon outil (un conseiller), notre santé peut être plusieurs fois meilleure, sans prendre un énième « abonnement ».
 
 En 2027, avec les progrès des modèles d'IA, avoir chacun son entraîneur, son nutritionniste et son conseiller personnalisés devient presque un jeu d'enfant.
 
-Le problème que je vois, c'est que vos données de santé ne vous appartiennent pas vraiment. Elles restent du côté des objets connectés et des appareils intelligents qui les enregistrent. Il existe des centaines d'applications pour le poids, le jeûne, l'alimentation et le sport, tout est éparpillé, et aujourd'hui il est difficile de tout réunir en 1 seul endroit.
+Pour moi, le problème, c'est que nos données de santé ne nous appartiennent pas. Elles restent du côté des objets connectés et des appareils intelligents qui les enregistrent. Il existe des centaines d'applications pour le poids, le jeûne, l'alimentation et le sport. Tout est éparpillé, et aujourd'hui il est difficile de tout réunir en 1 seul endroit.
 
 C'est ce qui me motive à lancer ce projet, et à le faire en open source. Je vais essayer de créer quelque chose d'utile qui aide au moins 1 personne (moi). Si quelqu'un d'autre s'y reconnaît et lui donne sa chance, j'en serai heureux. Dans tous les cas, je consacrerai beaucoup d'énergie à bien planifier, concevoir et tester Body Assistant.
 
@@ -27,9 +27,9 @@ C'est ce qui me motive à lancer ce projet, et à le faire en open source. Je va
 
 ## La vision
 
-Je veux que Body Assistant soit facile à installer sur n'importe quel ordinateur ou hébergement, avec une prise en main super simple. Je veux aussi des adaptateurs pour le plus grand nombre possible d'objets connectés et de trackers de santé intelligents, qui synchronisent vos données automatiquement. Nous commencerons par quelques-uns et en ajouterons d'autres avec l'aide de la communauté.
+Je veux que Body Assistant soit facile à installer sur n'importe quel ordinateur ou hébergement, avec un démarrage et une prise en main super simples. Je veux aussi des adaptateurs pour le plus grand nombre possible d'objets connectés et de trackers de santé intelligents, qui synchronisent vos données automatiquement. Nous commencerons par quelques-uns et en ajouterons d'autres avec l'aide de la communauté.
 
-Une fois les données structurées et réunies en un seul endroit, cela ouvre de belles possibilités de tableaux de bord personnalisés et d'AI Insights. Ils pourraient vous aider à préparer l'échange avec votre médecin : quoi demander, de quels examens discuter, et un document avec tout ce dont il a besoin dans vos données de santé.
+Une fois les données structurées et réunies en un seul endroit, cela ouvre de belles possibilités de tableaux de bord personnalisés et d'AI Insights. Ils pourraient vous aider à préparer l'échange avec votre médecin : à quel type de médecin parler et de quels examens discuter. Ils pourraient aussi préparer un document avec tout ce dont ce médecin précis a besoin dans vos données de santé.
 
 Body Assistant ne remplacera pas votre médecin. L'objectif est que vous arriviez bien préparé.
 
@@ -37,13 +37,13 @@ Body Assistant ne remplacera pas votre médecin. L'objectif est que vous arrivie
 
 - **Suivi manuel :** de la taille et des marqueurs sanguins à l'humeur. Les points de données seront standardisés, mais vous pourrez créer vos propres éléments à suivre.
 - **Habitudes et mesures :** poids, mensurations, habitudes et tout ce qui compte pour vous.
-- **Tableaux de bord :** des statistiques comme celles des applications de santé que vous connaissez, qui vous montrent comment va votre corps, mais disposées comme vous le voulez.
+- **Tableaux de bord :** des statistiques issues de toutes vos données disponibles, qui vous montrent comment va votre corps. Elles ressemblent à celles des applications de santé que vous connaissez, mais sont disposées comme vous le voulez.
 - **Synchronisation automatique :** des adaptateurs qui récupèrent vos données dans différents systèmes et les stockent localement, chez vous. Ensuite, vous en faites ce que vous voulez.
-- **AI Health Skills :** vous choisissez quelle partie de vos données est analysée, par quel modèle et dans quel but. Nous définirons les skills avec la communauté.
-- **Tous les appareils :** design responsive et PWA dans le navigateur, puis des applications mobiles natives plus tard.
+- **AI Health Skills :** vous choisissez quelle partie de vos données est analysée, par quel modèle et dans quel but. Nous définirons les skills avec la communauté, pour qu'elles vous aident à atteindre les objectifs qui comptent pour vous sur le moment.
+- **Tous les appareils :** design responsive, PWA dans le navigateur et applications mobiles natives. C'est une priorité absolue : vos données et la plateforme doivent être accessibles sur tous les appareils.
 - **Addons et thèmes :** pour que tout fonctionne et s'affiche comme vous le voulez.
 
-Je commence par le suivi manuel et les tableaux de bord, car sans de bonnes fondations, le reste n'a pas de sens. Viendront ensuite la synchronisation automatique et l'IA.
+Je commence par le suivi manuel et la synchronisation automatique, avec la même priorité. Sans de bonnes fondations, le reste n'a pas de sens. Viendront ensuite les tableaux de bord et l'IA.
 
 ### Adaptateurs et Addons
 
@@ -51,7 +51,7 @@ Il y aura 2 façons d'étendre la plateforme : les Ingest Adapters font entrer 
 
 #### Ingest Adapters
 
-Ce type d'adaptateur nous permettra de nous appuyer sur des projets OSS existants. Autour de chacun d'eux, nous construisons un module autonome et facile à déployer qui communique avec CORE, pour que vous n'ayez pas à maintenir cette intégration vous-même. Mon objectif est que nous maintenions des adaptateurs officiels pour des projets OSS populaires, activement développés et qui peuvent être « packagés », afin que les données et le flux d'ingestion correspondent aux besoins définis par le système.
+Ce type d'adaptateur nous permettra de nous appuyer sur des projets OSS existants. Autour de chacun d'eux, nous construirons un module autonome et facile à déployer qui communique avec CORE. Ainsi, vous n'aurez pas à maintenir cette intégration vous-même. Mon objectif est que nous maintenions des adaptateurs officiels pour des projets OSS populaires, activement développés et qui peuvent être « packagés ». Ainsi, les données et le flux d'ingestion pourront correspondre aux besoins définis par le système.
 
 Là aussi, l'objectif est que tout soit AI Config First, et que les adaptateurs s'ajoutent facilement au déploiement principal.
 
@@ -68,9 +68,9 @@ Ces projets sont indépendants et ne sont pas affiliés à Body Assistant.
 
 #### Addons
 
-Le projet aura une API documentée qui suivra SemVer et toutes les pratiques modernes d'accès à une API. Malgré cela, je n'essaierai pas de tout faire tenir dans CORE. Certaines des fonctionnalités qui ne sont pas indispensables pour que CORE serve les gens et leur donne tout ce dont ils ont besoin pour leur santé et leur corps seront peut-être construites sous forme de modules externes.
+Le projet aura une API documentée qui suivra SemVer et toutes les pratiques modernes d'accès à une API. Malgré cela, je n'essaierai pas de tout faire tenir dans CORE. CORE doit servir les gens et leur donner tout ce dont ils ont besoin pour leur santé et leur corps. Certaines des fonctionnalités qui ne sont pas indispensables pour cela seront peut-être construites sous forme de modules externes.
 
-Toujours avec l'idée d'AI First config & deploy, et avec des runbooks et des guides si vous voulez le faire à la main. Il nous reste encore à tracer les limites entre les différents modules.
+Ici aussi, l'idée est AI First config & deploy. Il y aura aussi des runbooks et des guides si vous voulez le faire à la main. Il nous reste encore à tracer les limites entre les différents modules.
 
 ### Applications
 
@@ -86,15 +86,15 @@ Dans les premières versions, les applications chercheront à vous offrir une in
 
 ### La plateforme est à vous
 
-Si vous vous intéressez à l'automatisation IoT, vous connaissez probablement Home Assistant. Une grande partie de la vision et le nom s'en inspirent (les deux projets ne sont pas affiliés). Dès le premier jour, Body Assistant sera donc conçu pour être à vous. La personnalisation est une priorité absolue pour moi.
+Si vous vous intéressez à l'automatisation IoT, vous connaissez probablement Home Assistant. Une grande partie de la vision et le nom s'en inspirent (les deux projets ne sont pas affiliés). Dès le premier jour, le système et son infrastructure seront donc conçus avec l'idée que la plateforme est à vous. Elle doit fonctionner et s'afficher comme vous le voulez. La personnalisation de l'affichage est une priorité absolue pour moi.
 
 ### Et mes données et l'IA ?
 
-Vos données restent chez vous. Si vous choisissez un modèle d'IA dans le cloud, il ne recevra que ce que vous décidez d'envoyer, et son fournisseur pourra vous facturer séparément. Si vous voulez que rien ne quitte votre machine, l'objectif est que vous puissiez aussi utiliser un modèle local.
+Vos données restent chez vous. Si vous choisissez un modèle d'IA dans le cloud, il ne recevra que ce que vous décidez d'envoyer. Son fournisseur pourra vous facturer séparément. Si vous voulez que rien ne quitte votre machine, l'objectif est que vous puissiez aussi utiliser un modèle local.
 
 ## Communauté
 
-Si cette vision vous plaît, je serais heureux de voir une communauté se former naturellement autour d'elle, avec des gens qui aident de toutes sortes de façons : de la programmation et du design jusqu'aux médecins qui prépareraient des AI Skills dans leur domaine.
+Si cette vision vous plaît, je serais heureux de voir une communauté se former naturellement autour d'elle, avec des gens qui aident de toutes sortes de façons : de la programmation et du design jusqu'aux médecins qui prépareraient des AI Skills personnalisées dans leur domaine.
 
 Si cela vous intéresse, écrivez-moi de la façon qui vous convient. Parlons-en !
 
@@ -108,7 +108,7 @@ L'idée m'est venue dès mai 2026, mais 2027 me semble être la bonne année pou
 
 Pour que le projet réussisse, je dois être sûr d'avoir le temps de le développer, de le maintenir et de l'organiser. Au début, tout dépend directement du temps et des ressources dont je dispose.
 
-J'ai déjà un MVP fonctionnel intégré à mon site personnel, [openfatso.com](https://openfatso.com). À partir du 1er janvier 2027, j'y ouvre mes données de santé, et je m'en servirai pour vous rendre des comptes pendant que j'essaie de « réparer » ma santé et mon corps.
+J'ai déjà un MVP fonctionnel intégré à mon site personnel, [openfatso.com](https://openfatso.com). À partir du 1er janvier 2027, j'y ouvre mes données de santé. C'est ainsi que je vous rendrai des comptes pendant que j'essaie de « réparer » ma santé et mon corps.
 
 Je m'attends à ce que le projet demande pas mal de ressources, des abonnements IA aux serveurs pour tester les builds. Pour l'instant, je les prendrai en charge moi-même, avec mon propre argent. Si le projet s'approche de ce que j'ai en tête, je réfléchirai à un moyen de le financer.
 

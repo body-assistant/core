@@ -7,7 +7,7 @@ Body Assistant is an open source health tracking platform that is yours and runs
 Only what is listed here is approved. If something is missing, ask. Only Angel, the maintainer, approves changes to this section.
 
 - **Now:** idea stage. This repo holds the README, its translations and the contributing guide. There is no app code yet, so there is nothing to build, run or test.
-- **First:** manual tracking and dashboards. After that, automatic sync and AI.
+- **First:** manual tracking and automatic sync, with equal priority. After that, dashboards and AI.
 - **License:** AGPL-3.0 for core. Official modules in their own repos may use Apache-2.0.
 - **Not decided:** tech stack, architecture, data model, dates.
 

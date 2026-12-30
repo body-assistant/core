@@ -120,4 +120,4 @@ Der Kern von Body Assistant steht unter der Lizenz [AGPL-3.0](../../LICENSE). Du
 
 Offizielle Module, die in eigenen Repositorys liegen, können Apache-2.0 verwenden. Jedes Repository hat seine eigene Lizenzdatei.
 
-<!-- Translated from the English README of 2026-12-28 -->
+<!-- Translated from the English README of 2026-12-29 -->

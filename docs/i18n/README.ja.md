@@ -120,4 +120,4 @@ Body Assistantのコアは[AGPL-3.0](../../LICENSE)でライセンスされて�
 
 独自のリポジトリにある公式モジュールは、Apache-2.0を使用する場合があります。各リポジトリには、それぞれのライセンスファイルがあります。
 
-<!-- Translated from the English README of 2026-12-28 -->
+<!-- Translated from the English README of 2026-12-29 -->

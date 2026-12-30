@@ -120,4 +120,4 @@ Body Assistant 核心采用 [AGPL-3.0](../../LICENSE) 许可证。你可以使�
 
 位于独立仓库中的官方模块可能会使用 Apache-2.0。每个仓库都有自己的许可证文件。
 
-<!-- Translated from the English README of 2026-12-28 -->
+<!-- Translated from the English README of 2026-12-29 -->

@@ -120,4 +120,4 @@ Body Assistant 코어에는 [AGPL-3.0](../../LICENSE) 라이선스가 적용돼�
 
 별도의 저장소에 있는 공식 모듈은 Apache-2.0을 사용할 수 있어요. 각 저장소에는 자체 라이선스 파일이 있어요.
 
-<!-- Translated from the English README of 2026-12-28 -->
+<!-- Translated from the English README of 2026-12-29 -->

@@ -120,4 +120,4 @@
 
 قد تستخدم الوحدات الرسمية الموجودة في مستودعات خاصة بها ترخيص Apache-2.0. لكل مستودع ملف ترخيص خاص به.
 
-<!-- Translated from the English README of 2026-12-28 -->
+<!-- Translated from the English README of 2026-12-29 -->

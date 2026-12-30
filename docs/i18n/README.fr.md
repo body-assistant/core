@@ -120,4 +120,4 @@ Le cœur de Body Assistant est distribué sous licence [AGPL-3.0](../../LICENSE)
 
 Les modules officiels qui ont leur propre dépôt peuvent utiliser Apache-2.0. Chaque dépôt contient son propre fichier de licence.
 
-<!-- Translated from the English README of 2026-12-28 -->
+<!-- Translated from the English README of 2026-12-29 -->

@@ -120,4 +120,4 @@ El núcleo de Body Assistant se distribuye bajo la licencia [AGPL-3.0](../../LIC
 
 Los módulos oficiales que tienen su propio repositorio pueden usar Apache-2.0. Cada repositorio tiene su propio archivo de licencia.
 
-<!-- Translated from the English README of 2026-12-28 -->
+<!-- Translated from the English README of 2026-12-29 -->
